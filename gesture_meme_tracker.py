@@ -15,11 +15,12 @@ mp_drawing = mp.solutions.drawing_utils
 
 # Dictionary mapping gestures to meme image/video filenames
 GESTURE_MEMES = {
+    "openpalm": "open_palm.jpg", 
     "jijija": "JIJIJA.mp4",      # Laughing emotionally
     "mimimi": "MIMIMI.mp4",      # Hands close to face cheeks
     "sixseven": "SIXSEVEN.mp4",  # Hands moving up/down like balance
     "cerrao": "CERRAO.mp4",      # One finger on jaw
-    "none": "ok_sign.jpg"  # Default/neutral gesture
+    "none": "peace.jpg"  # Default/neutral gesture
 }
 
 

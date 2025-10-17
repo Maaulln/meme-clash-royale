@@ -104,8 +104,3 @@ You can easily customize the script:
 ## 📄 License
 
 Free to use and modify for educational purposes!
-
----
-
-**Gesture Meme Tracker** - Made with ❤️ using Python, OpenCV, and MediaPipe
-
